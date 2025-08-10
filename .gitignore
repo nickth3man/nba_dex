@@ -1,0 +1,27 @@
+# Generated from schema.md to manage tracked artifacts
+# Keep documentation while ignoring large datasets and OS artifacts
+
+# Data files (listed in schema)
+csv/*.csv
+
+# Allow keeping the csv directory structure if needed (requires a .gitkeep if you want folder tracked)
+!csv/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archives and temporary files
+*.zip
+*.7z
+*.tar
+*.gz
+*.tmp
+*.bak
+*.swp
+
+# Logs
+*.log
+
+
